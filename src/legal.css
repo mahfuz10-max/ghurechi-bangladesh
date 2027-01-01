@@ -1,0 +1,12 @@
+.legal-header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:18px 5vw;background:#092f25;color:#fff}
+.legal-header nav{display:flex;gap:18px;flex-wrap:wrap}
+.legal-header a{color:#fff;text-decoration:none;font-weight:600}
+.legal-header nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.legal{padding:56px 5vw 80px;background:#f4f7f3;min-height:70svh}
+.legal article{max-width:780px;margin:0 auto;background:#fff;border:1px solid #e1e9df;border-radius:28px;box-shadow:0 12px 52px #1734230b;padding:clamp(24px,4vw,48px)}
+.legal h1{font-size:clamp(30px,4vw,44px);font-weight:750;line-height:1.35;color:#10392c}
+.legal-updated{color:#61776e;font-size:14px;margin:8px 0 24px}
+.legal h2{font-size:22px;font-weight:720;color:#0c533e;margin:28px 0 8px}
+.legal p{color:#33473e;line-height:1.85;margin:10px 0}
+.legal a{color:#086247;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+@media(max-width:600px){.legal{padding:32px 14px 56px}.legal article{border-radius:20px}}
