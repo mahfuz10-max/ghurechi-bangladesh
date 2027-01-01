@@ -1,0 +1,37 @@
+import { useRef } from 'react'
+import { createRoot } from 'react-dom/client'
+import '@fontsource-variable/noto-sans-bengali'
+import './style.css'
+import './tools.css'
+import Maker from './Maker'
+import Contribute from './Contribute'
+import Hero, { Brand } from './Hero'
+function App() {
+  const addScene = useRef()
+  return (
+    <>
+      <Hero onPlace={(name) => addScene.current?.(name)} />
+      <Maker addScene={addScene} />
+      <Contribute />
+      <footer>
+        <Brand />
+        <span>ভিডিওর রুট তোমার ব্রাউজারেই থাকে।</span>
+        <a href="#contribute">কন্ট্রিবিউশন</a>
+        <a href="/credits.txt" target="_blank" rel="noreferrer">
+          ম্যাপ ও মিডিয়ার উৎস
+        </a>
+        <div className="developer-credit" lang="en">
+          Developed by{' '}
+          <a
+            href="https://itsmahfuz.site"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Mustafizur Rahman Mahfuz
+          </a>
+        </div>
+      </footer>
+    </>
+  )
+}
+createRoot(document.getElementById('root')).render(<App />)

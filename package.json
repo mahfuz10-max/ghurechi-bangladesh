@@ -1,0 +1,36 @@
+{
+  "name": "ghurechi-bangladesh",
+  "version": "1.0.0",
+  "description": "বাংলাদেশের ভ্রমণ থেকে অ্যানিমেটেড ম্যাপ ভিডিও",
+  "scripts": {
+    "test": "node --test",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "type": "module",
+  "dependencies": {
+    "@dnd-kit/core": "^6.3.1",
+    "@dnd-kit/sortable": "^10.0.0",
+    "@dnd-kit/utilities": "^3.2.2",
+    "@ffmpeg/core": "^0.12.10",
+    "@ffmpeg/ffmpeg": "^0.12.15",
+    "@fontsource-variable/noto-sans-bengali": "^6.0.1",
+    "@supabase/auth-js": "^2.121.0",
+    "@turf/boolean-point-in-polygon": "^7.5.1",
+    "@turf/distance": "^7.5.1",
+    "lucide-react": "^1.98.0",
+    "maplibre-gl": "^6.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.4.0",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.6"
+  },
+  "private": true
+}

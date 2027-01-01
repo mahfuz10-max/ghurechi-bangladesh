@@ -1,0 +1,683 @@
+.hero {
+  --gold: #ffdd8c;
+  --gutter: max(6vw, calc((100vw - 1580px) / 2));
+  isolation: isolate;
+  position: relative;
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  color: white;
+  background: linear-gradient(125deg, #0f4940, #082d26 55%, #1e624d);
+  padding: 140px var(--gutter) 154px;
+}
+.scenery,
+.tint {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+.tint {
+  z-index: -1;
+  background:
+    linear-gradient(
+      90deg,
+      #001c1bd9 0%,
+      #001f1c96 32%,
+      #021f1d20 64%,
+      transparent 88%
+    ),
+    linear-gradient(
+      180deg,
+      #021c219c 0%,
+      transparent 24%,
+      transparent 62%,
+      #001c1ce8 100%
+    );
+}
+.hero header,
+.scene-nav {
+  position: absolute;
+  left: var(--gutter);
+  right: var(--gutter);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.hero header {
+  top: clamp(24px, 4.6vh, 60px);
+}
+.brand,
+.hero nav,
+.hero nav button,
+.hero-actions,
+.hero-actions button,
+.scene-caption,
+.scene-controls,
+.indicators {
+  display: flex;
+  align-items: center;
+}
+.brand {
+  gap: 9px;
+  color: white;
+  font-size: clamp(24px, 2vw, 36px);
+  font-weight: 780;
+  white-space: nowrap;
+  letter-spacing: -0.035em;
+}
+.brand img {
+  width: 48px;
+  filter: drop-shadow(0 2px 4px #143b2d66);
+}
+.brand em {
+  color: var(--gold, #ffdd8c);
+  font-style: normal;
+  font-weight: 720;
+}
+.brand span {
+  padding-top: 4px;
+}
+.hero nav {
+  gap: clamp(22px, 2.7vw, 54px);
+}
+.hero nav button {
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 550;
+  white-space: nowrap;
+  min-height: 42px;
+}
+.hero nav svg {
+  width: 19px;
+  height: 19px;
+}
+.hero nav button:hover,
+.scene-caption:hover span {
+  color: var(--gold);
+}
+.hero nav .share,
+.sample-btn,
+.scene-controls button {
+  background: #0e242326;
+  border: 1px solid #ffffff75;
+  border-radius: 60px;
+  backdrop-filter: blur(10px);
+}
+.hero nav .share {
+  padding: 10px 20px;
+}
+.hero nav .share:hover,
+.hero-actions .sample-btn:hover,
+.scene-controls button:hover {
+  background: #ffffff24;
+  color: white;
+}
+.hero-content {
+  position: relative;
+}
+.hero h1 {
+  font-size: clamp(62px, 5.72vw, 110px);
+  line-height: 1.22;
+  letter-spacing: -0.03em;
+  font-weight: 780;
+  text-shadow: 0 2px 20px #001c1b16;
+}
+.hero h1 span {
+  position: relative;
+  display: inline-block;
+  color: var(--gold);
+}
+.airplane {
+  position: absolute;
+  width: 31%;
+  left: 105%;
+  top: 2%;
+  overflow: visible;
+  transform: rotate(4deg);
+}
+.hero-content p {
+  font-size: clamp(18px, 1.49vw, 26px);
+  line-height: 1.65;
+  font-weight: 430;
+  margin-top: clamp(20px, 3vh, 34px);
+  color: #f3fbf9;
+}
+.hero-actions {
+  gap: 16px;
+  margin-top: clamp(25px, 4vh, 48px);
+}
+.hero-actions button {
+  justify-content: center;
+  height: clamp(54px, 4.3vw, 72px);
+  border-radius: 52px;
+  gap: 12px;
+  padding: 0 28px;
+  white-space: nowrap;
+  font-size: clamp(17px, 1.27vw, 22px);
+  font-weight: 580;
+}
+.hero-actions .make {
+  background: var(--gold);
+  color: #0b382e;
+  font-weight: 730;
+  gap: 20px;
+}
+.make svg {
+  width: 22px;
+  transition: transform 0.2s;
+}
+.make:hover {
+  background: #ffe8b2;
+  transform: translateY(-2px);
+}
+.make:hover svg {
+  transform: translateX(4px);
+}
+.hero-actions .sample-btn {
+  border-color: #ffffffad;
+}
+.sample-btn svg {
+  width: 16px;
+}
+.scene-nav {
+  bottom: clamp(32px, 5.6vh, 70px);
+  gap: 16px;
+}
+.scene-caption {
+  text-align: left;
+  gap: 12px;
+  line-height: 1.38;
+  font-size: clamp(18px, 1.35vw, 24px);
+  font-weight: 640;
+}
+.scene-caption span {
+  animation: rise 0.45s ease-out;
+}
+.scene-caption svg {
+  width: 23px;
+  height: 23px;
+  color: var(--gold);
+}
+.scene-caption .add-scene {
+  color: white;
+  padding: 4px;
+  border: 1px solid #ffffff66;
+  border-radius: 50%;
+  width: 26px;
+  height: 26px;
+  margin-left: 4px;
+}
+.scene-caption:hover .add-scene {
+  color: #133f32;
+  background: var(--gold);
+}
+.scene-caption small {
+  display: block;
+  color: #ffffffc9;
+  font-size: 14px;
+  font-weight: 440;
+  margin-top: 4px;
+}
+.indicators {
+  gap: clamp(7px, 0.75vw, 15px);
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.indicators button {
+  width: clamp(48px, 4.9vw, 90px);
+  aspect-ratio: 1.38;
+  border-radius: 10px;
+  box-shadow: 0 0 0 1px #fff5;
+  position: relative;
+  opacity: 0.73;
+  transition:
+    opacity 0.2s,
+    box-shadow 0.2s,
+    transform 0.2s;
+}
+.indicators img {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: inherit;
+}
+.indicators button[aria-current='true'] {
+  box-shadow:
+    0 0 0 2px #12322b,
+    0 0 0 4px var(--gold);
+  opacity: 1;
+}
+.indicators button:hover {
+  opacity: 1;
+  transform: translateY(-3px);
+}
+.scene-controls {
+  gap: 10px;
+}
+.scene-controls span {
+  font-size: 16px;
+  font-variant-numeric: tabular-nums;
+  margin-right: 10px;
+}
+.scene-controls i {
+  font-style: normal;
+  color: #ffffff85;
+  margin: 0 3px;
+}
+.scene-controls button {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+}
+.scene-controls svg {
+  width: 21px;
+}
+.scene-controls .pause svg {
+  width: 14px;
+}
+@keyframes rise {
+  from {
+    opacity: 0.3;
+    transform: translateY(3px);
+  }
+}
+.pop {
+  margin: auto;
+  color: #133d32;
+  background: white;
+  border: none;
+  border-radius: 22px;
+  width: min(92%, 490px);
+  max-height: 90dvh;
+}
+.pop > div {
+  padding: 32px;
+  position: relative;
+}
+.pop::backdrop {
+  background: #031711bd;
+  backdrop-filter: blur(7px);
+}
+.pop h2 {
+  font-size: 25px;
+  font-weight: 700;
+  margin: 0 18px 23px 0;
+}
+.pop .close {
+  position: absolute;
+  top: 15px;
+  right: 14px;
+  border-radius: 50%;
+  background: #f3f7f6;
+  color: #123b31;
+  padding: 6px;
+  z-index: 2;
+}
+.pop .close svg {
+  width: 19px;
+  height: 19px;
+}
+.pop .input {
+  margin: 19px 0;
+  direction: ltr;
+}
+.instruction {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 19px;
+}
+.instruction svg {
+  flex: none;
+  color: #23765a;
+}
+.pop p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #4f6d64;
+}
+.pop.sample {
+  width: min(90vw, 46svh);
+  background: #061d15;
+}
+.pop.sample > div {
+  padding: 0;
+}
+.sample video {
+  width: 100%;
+  aspect-ratio: 9/16;
+}
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+  background: #0c332b;
+  padding: 32px 6%;
+  font-size: 14px;
+  color: #d0dbd4;
+}
+footer .brand {
+  font-size: 22px;
+}
+footer img {
+  max-width: 30px;
+}
+@media (max-width: 1100px) {
+  .hero {
+    --gutter: 5%;
+  }
+  .scene-controls span {
+    display: none;
+  }
+  .scene-caption {
+    gap: 7px;
+    font-size: 16px;
+  }
+  .scene-caption small {
+    font-size: 13px;
+  }
+  .hero h1 {
+    font-size: 6.5vw;
+  }
+  .scene-controls {
+    gap: 7px;
+  }
+  .hero nav {
+    gap: 22px;
+  }
+  .indicators button {
+    width: 4.65vw;
+  }
+}
+@media (max-width: 920px) {
+  .hero {
+    padding: 120px var(--gutter) 180px;
+  }
+  .hero h1 {
+    font-size: 7.8vw;
+  }
+  .brand {
+    font-size: 23px;
+    gap: 6px;
+  }
+  .brand img {
+    width: 38px;
+  }
+  .hero nav {
+    gap: 16px;
+  }
+  .hero nav button {
+    font-size: 14px;
+  }
+  .hero nav .share {
+    padding: 8px 12px;
+  }
+  .hero-actions button {
+    height: 52px;
+    font-size: 17px;
+    padding: 0 22px;
+  }
+  .scene-nav {
+    display: grid;
+    grid-template-columns: auto auto;
+    row-gap: 22px;
+    bottom: 4.5svh;
+  }
+  .scene-controls {
+    justify-self: end;
+  }
+  .scene-controls span {
+    display: block;
+  }
+  .indicators {
+    grid-area: 2/1/3/3;
+    position: static;
+    transform: none;
+    gap: 12px;
+    justify-content: space-between;
+  }
+  .indicators button {
+    width: 100%;
+    max-width: 100px;
+    aspect-ratio: 1.6;
+  }
+  .scene-caption {
+    font-size: 18px;
+  }
+  .hero nav .help span {
+    display: none;
+  }
+  .scenery {
+    object-position: 57% center;
+  }
+}
+@media (max-width: 620px) {
+  .hero {
+    --gutter: 5.6%;
+    align-items: flex-end;
+    padding: 185px var(--gutter) max(190px, 23svh);
+  }
+  .hero header {
+    top: 20px;
+  }
+  .hero nav {
+    gap: 12px;
+  }
+  .hero nav button {
+    min-height: 34px;
+  }
+  .hero nav .tool-jump {
+    gap: 5px;
+    font-size: 13px;
+  }
+  .hero nav .share span {
+    display: none;
+  }
+  .hero nav .share {
+    padding: 8px;
+  }
+  .hero nav .share svg {
+    height: 16px;
+    width: 16px;
+  }
+  .brand {
+    font-size: 19px;
+    gap: 5px;
+  }
+  .brand img {
+    width: 32px;
+  }
+  .scenery {
+    object-position: 68% center;
+    height: clamp(44%, calc(118% - 260px - 46vw), 69%);
+    mask-image: linear-gradient(black 61%, transparent 100%);
+  }
+  .tint {
+    background:
+      linear-gradient(
+        180deg,
+        #041c1ad9,
+        transparent 24%,
+        #05221f10 37%,
+        #031d1ba3 55%,
+        #031e1dd4 100%
+      ),
+      linear-gradient(58deg, #04241fbb, transparent 62%);
+  }
+  .hero h1 {
+    font-size: 10.1vw;
+    line-height: 1.27;
+  }
+  .hero-content p {
+    font-size: clamp(14px, 3.95vw, 20px);
+    margin-top: 17px;
+    line-height: 1.7;
+  }
+  .hero-actions {
+    gap: 12px;
+    margin-top: 24px;
+  }
+  .hero-actions button {
+    font-size: clamp(14px, 3.92vw, 18px);
+    height: 50px;
+    padding: 0 5vw;
+    gap: 9px;
+  }
+  .hero-actions .make {
+    gap: 12px;
+  }
+  .hero-actions button svg {
+    width: 17px;
+  }
+  .hero-actions .sample-btn svg {
+    width: 13px;
+  }
+  .scene-nav {
+    row-gap: 18px;
+    bottom: max(28px, 4.5svh);
+  }
+  .scene-caption {
+    font-size: 15px;
+    gap: 7px;
+  }
+  .scene-caption small {
+    font-size: 12px;
+    margin-top: 2px;
+  }
+  .scene-caption svg {
+    width: 17px;
+  }
+  .scene-caption .add-scene {
+    width: 22px;
+    height: 22px;
+    margin-left: 1px;
+  }
+  .scene-controls span {
+    display: none;
+  }
+  .scene-controls button {
+    width: 36px;
+    height: 36px;
+  }
+  .scene-controls .pause svg {
+    width: 12px;
+  }
+  .indicators {
+    gap: 2.2vw;
+  }
+  .indicators button {
+    border-radius: 7px;
+    aspect-ratio: 1.13;
+  }
+  .indicators button[aria-current='true'] {
+    box-shadow:
+      0 0 0 1px #12322b,
+      0 0 0 3px var(--gold);
+  }
+  .pop > div {
+    padding: 26px 20px;
+  }
+  footer {
+    justify-content: center;
+    flex-direction: column;
+  }
+}
+@media (max-width: 620px) and (max-aspect-ratio: 1/2) and (min-height: 800px) {
+  .scenery {
+    height: 66%;
+  }
+}
+@media (max-width: 410px) {
+  .hero nav .tool-jump span {
+    display: none;
+  }
+  .scene-caption > svg:first-child {
+    display: none;
+  }
+}
+@media (max-width: 365px) {
+  .brand {
+    font-size: 17px;
+  }
+  .hero nav {
+    gap: 9px;
+  }
+  .scene-controls {
+    gap: 4px;
+  }
+  .scene-controls button {
+    width: 32px;
+    height: 32px;
+  }
+  .hero-actions button {
+    padding: 0 14px;
+  }
+  .scene-nav {
+    gap: 14px 5px;
+  }
+  .hero-content p {
+    font-size: 13px;
+  }
+}
+@media (max-height: 720px) and (max-width: 620px) {
+  .hero {
+    padding-top: 140px;
+    padding-bottom: 169px;
+  }
+}
+@media (max-height: 570px) and (min-width: 621px) {
+  .hero {
+    padding: 82px var(--gutter) 100px;
+  }
+  .hero header {
+    top: 12px;
+  }
+  .hero h1 {
+    font-size: clamp(32px, 8vh, 52px);
+  }
+  .hero-content p {
+    font-size: 15px;
+    margin-top: 10px;
+  }
+  .hero-actions {
+    margin-top: 14px;
+  }
+  .hero-actions button {
+    height: 42px;
+    font-size: 15px;
+  }
+  .indicators {
+    display: none;
+  }
+  .scene-nav {
+    bottom: 14px;
+  }
+}
+footer .developer-credit {
+  flex: 0 0 100%;
+  padding-top: 19px;
+  margin-top: 6px;
+  border-top: 1px solid #ffffff26;
+  text-align: center;
+  font:
+    400 14px/1.65 system-ui,
+    sans-serif;
+}
+footer .developer-credit a {
+  font-weight: 600;
+  color: #ffda83;
+}
+footer .developer-credit a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}

@@ -1,0 +1,46 @@
+ঘুরেছি বাংলাদেশ
+ম্যাপ, চিত্র ও অডিওর উৎস
+
+বাংলাদেশের জেলা সীমানা ও লোগোর মানচিত্র
+Bangladesh Bureau of Statistics (BBS) and OCHA ROAP, via geoBoundaries gbOpen BGD ADM2 (2020).
+Simplified boundaries. The logo uses a stylized national silhouette derived by dissolving district boundaries.
+CC BY 3.0 IGO https://creativecommons.org/licenses/by/3.0/igo/
+https://www.geoboundaries.org/api/current/gbOpen/BGD/ADM2/
+https://data.humdata.org/dataset/administrative-boundaries-of-bangladesh-as-of-2015
+
+স্থলভাগ, নদী, রাস্তা ও আন্তর্জাতিক সীমানা
+Made with Natural Earth. Public domain 1:10m, cropped and simplified.
+https://www.naturalearthdata.com/
+
+স্যাটেলাইট ম্যাপ
+NASA Earth Observatory, Blue Marble Shaded Relief and Bathymetry via NASA EOSDIS GIBS.
+A regional mosaic. This is a static composite, not live satellite imagery.
+https://earthobservatory.nasa.gov/features/BlueMarble
+https://www.earthdata.nasa.gov/eosdis/science-system-description/eosdis-components/gibs
+
+বাংলাদেশের সাতটি দৃশ্য এআই দিয়ে তৈরি চিত্র থেকে বানানো। বাস্তব স্থানের সঙ্গে কিছু অমিল থাকতে পারে।
+চারটি মৌলিক যন্ত্রসংগীত OpenAI Sound দিয়ে এই প্রজেক্টের জন্য তৈরি। নিজস্ব ফাইল ব্যবহার করলে প্রকাশের অধিকার নিশ্চিত করুন।
+Noto Sans Bengali — SIL Open Font License, see /font-license.txt
+MapLibre GL JS — BSD 3-Clause. Turf.js — MIT.
+FFmpeg.wasm — https://github.com/ffmpegwasm/ffmpeg.wasm
+The optional local conversion uses the unmodified @ffmpeg/core 0.12.10 single-thread build (GPL-2.0-or-later, including x264).
+Source and build recipes https://github.com/ffmpegwasm/ffmpeg.wasm/tree/v0.12.10
+https://ffmpeg.org/ and https://www.videolan.org/developers/x264.html
+https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+
+ঢাকা ও আশপাশের স্যাটেলাইট চিত্র
+Contains modified Copernicus Sentinel data (2026). Sentinel-2 L2A 46QBM, 20 Jan 2026 via AWS Earth Search.
+https://dataspace.copernicus.eu/
+
+উপজেলার নাম
+Nuhil Mehdy, bangladesh-geocode. MIT License, see /geocode-license.txt
+https://github.com/nuhil/bangladesh-geocode
+উপজেলার কেন্দ্র ও জেলা শনাক্তকরণ আনুমানিক।
+
+বিশ্ব মানচিত্র
+Made with Natural Earth. Public domain 1:50m, simplified. Includes countries and territories.
+https://www.naturalearthdata.com/
+
+ট্রেনের সময়সূচি
+বাংলাদেশ রেলওয়ের ২০২৪ সালের সময়সূচি থেকে বাছাই করা আন্তঃনগর ট্রেন। হালনাগাদ সময় ও স্টেশন সরকারি সাইটে দেখুন।
+https://railway.gov.bd/pages/static-pages/691997d5933eb65569ddf8e2

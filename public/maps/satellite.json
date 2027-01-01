@@ -1,0 +1,148 @@
+{
+  "version": 8,
+  "sources": {
+    "land": {
+      "type": "geojson",
+      "data": "/maps/land.json"
+    },
+    "rivers": {
+      "type": "geojson",
+      "data": "/maps/rivers_lake_centerlines.json"
+    },
+    "roads": {
+      "type": "geojson",
+      "data": "/maps/roads.json"
+    },
+    "border": {
+      "type": "geojson",
+      "data": "/maps/admin_0_boundary_lines_land.json"
+    },
+    "districts": {
+      "type": "geojson",
+      "data": "/src/districts.json"
+    },
+    "earth": {
+      "type": "image",
+      "url": "/maps/earth.jpg",
+      "coordinates": [
+        [
+          84.375,
+          31.952162238024968
+        ],
+        [
+          95.625,
+          31.952162238024968
+        ],
+        [
+          95.625,
+          15.284185114076433
+        ],
+        [
+          84.375,
+          15.284185114076433
+        ]
+      ]
+    }
+  },
+  "layers": [
+    {
+      "id": "water",
+      "type": "background",
+      "paint": {
+        "background-color": "#081d29"
+      }
+    },
+    {
+      "id": "land",
+      "type": "fill",
+      "source": "land",
+      "paint": {
+        "fill-color": "#183b3c"
+      }
+    },
+    {
+      "id": "earth",
+      "source": "earth",
+      "type": "raster",
+      "paint": {
+        "raster-fade-duration": 0,
+        "raster-brightness-min": 0.035,
+        "raster-brightness-max": 0.89,
+        "raster-saturation": 0.18
+      }
+    },
+    {
+      "id": "country",
+      "type": "fill",
+      "source": "districts",
+      "paint": {
+        "fill-color": "#206153",
+        "fill-opacity": 0.03
+      }
+    },
+    {
+      "id": "roads",
+      "type": "line",
+      "source": "roads",
+      "paint": {
+        "line-color": "#87ab96",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          5,
+          0.35,
+          10,
+          1.2
+        ],
+        "line-opacity": 0.16
+      }
+    },
+    {
+      "id": "rivers",
+      "type": "line",
+      "source": "rivers",
+      "paint": {
+        "line-color": "#70abba",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          5,
+          1.3,
+          9,
+          4
+        ],
+        "line-opacity": 0.45
+      }
+    },
+    {
+      "id": "districts",
+      "type": "line",
+      "source": "districts",
+      "paint": {
+        "line-color": "#faebba",
+        "line-width": 0.85,
+        "line-opacity": 0.32
+      }
+    },
+    {
+      "id": "border",
+      "type": "line",
+      "source": "border",
+      "paint": {
+        "line-color": "#e5dcae",
+        "line-width": 1.4,
+        "line-opacity": 0.72
+      }
+    }
+  ]
+}
